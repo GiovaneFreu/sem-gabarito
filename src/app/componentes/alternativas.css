@@ -1,0 +1,78 @@
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  border-top: 1px solid var(--rosa);
+}
+
+li:last-child {
+  border-bottom: 1px solid var(--rosa);
+}
+
+button {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3.75rem;
+  padding: 0.5rem 0;
+  font: 500 1.125rem/1.35 var(--fonte);
+  text-align: left;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.bolinha {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  overflow: hidden;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  line-height: 1;
+  color: var(--rosa-forte);
+  background: var(--papel);
+  border: 2px solid var(--rosa-forte);
+  border-radius: 50%;
+}
+
+/* A tinta da caneta cobre a letra, como no cartão de verdade */
+.bolinha::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: var(--caneta);
+  border-radius: 50%;
+  scale: 0;
+  transition: scale 140ms ease-out;
+}
+
+button:hover .bolinha {
+  border-color: var(--caneta);
+}
+
+button[aria-pressed='true'] .bolinha {
+  border-color: var(--caneta);
+}
+
+button[aria-pressed='true'] .bolinha::after {
+  scale: 1;
+}
+
+button:focus-visible {
+  outline-offset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bolinha::after {
+    transition: none;
+  }
+}

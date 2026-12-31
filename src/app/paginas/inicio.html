@@ -1,0 +1,32 @@
+@switch (testes.estado()) {
+  @case ('carregando') {
+    <p class="area aviso" role="status">Carregando os testes…</p>
+  }
+  @case ('erro') {
+    <app-erro-carga />
+  }
+  @case ('pronto') {
+    @if (destaque(); as teste) {
+      <div class="faixa">
+        <div class="area">
+          <h1>Aqui nenhuma resposta está errada</h1>
+          <div class="colunas">
+            <section class="folha" aria-labelledby="titulo-destaque">
+              <h2 id="titulo-destaque">
+                <a [routerLink]="['/testes', teste.slug]">{{ teste.titulo }}</a>
+              </h2>
+              <p>Comece por aqui: {{ teste.perguntas[0].texto }}</p>
+              <app-alternativas
+                [opcoes]="teste.perguntas[0].opcoes"
+                [marcada]="respostas.de(teste)[0]"
+                (marcar)="comecar(teste, $event)"
+              />
+            </section>
+            <app-bolinhas [desenho]="desenho()" />
+          </div>
+        </div>
+      </div>
+      <app-outros-testes titulo="Escolha outro teste" [exceto]="teste.slug" />
+    }
+  }
+}

@@ -1,0 +1,99 @@
+@import '@fontsource-variable/archivo/wdth.css';
+
+:root {
+  --papel: #ffffff;
+  --rosa-claro: #fde8ef;
+  --rosa: #f3a9c0;
+  --rosa-forte: #b01e56;
+  --caneta: #1b2fb3;
+  --tinta: #17161f;
+
+  --fonte: 'Archivo Variable', system-ui, sans-serif;
+  --marcas: clamp(0.625rem, 1.6vw, 1.25rem);
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+/* As marcas pretas na borda imitam as que orientam a leitora de cartões */
+body {
+  margin: 0;
+  color: var(--tinta);
+  background: var(--papel);
+  font: 400 1.0625rem/1.55 var(--fonte);
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--marcas);
+  height: 100%;
+  background: repeating-linear-gradient(var(--tinta) 0 0.625rem, transparent 0.625rem 2rem);
+}
+
+body {
+  position: relative;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+h1 {
+  margin: 0;
+  font: 850 clamp(2rem, 5vw, 3.75rem) / 1 var(--fonte);
+  font-stretch: 118%;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--caneta);
+  outline-offset: 3px;
+}
+
+.area {
+  width: 100%;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-inline: calc(var(--marcas) + clamp(0.875rem, 3.4vw, 2.5rem)) clamp(1rem, 4vw, 2.5rem);
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.25rem 1.5rem;
+  font: 700 1.0625rem/1.2 var(--fonte);
+  color: var(--papel);
+  background: var(--caneta);
+  border: 0;
+  border-radius: 1.5rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: #14238a;
+}
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

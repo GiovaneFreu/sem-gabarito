@@ -1,0 +1,60 @@
+@if (teste(); as teste) {
+  @if (resultado(); as resultado) {
+    <article class="faixa">
+      <div class="area colunas">
+        <app-bolinhas [desenho]="resultado.desenho" [pintar]="true" />
+        <div>
+          <p class="origem">{{ teste.titulo }}</p>
+          <h1>{{ titulo() }}</h1>
+          <p class="texto">{{ resultado.texto }}</p>
+          <dl>
+            <div>
+              <dt>Combina com</dt>
+              <dd>{{ resultado.combina }}</dd>
+            </div>
+            <div>
+              <dt>Não combina com</dt>
+              <dd>{{ resultado.evite }}</dd>
+            </div>
+          </dl>
+          <div class="acoes">
+            @if (contagem()) {
+              <button type="button" class="botao" (click)="copiarLink()">
+                <span aria-live="polite">{{ rotuloCopia() }}</span>
+              </button>
+              <button type="button" class="simples" (click)="refazer(teste)">Fazer de novo</button>
+              <a class="simples" [routerLink]="['/testes', teste.slug]">Mudar uma resposta</a>
+            } @else {
+              <a class="botao" [routerLink]="['/testes', teste.slug]">Fazer este teste</a>
+            }
+          </div>
+        </div>
+      </div>
+    </article>
+
+    @if (contagem(); as contagem) {
+      <section class="area contagem" aria-labelledby="titulo-contagem">
+        <h2 id="titulo-contagem">Como as suas respostas se dividiram</h2>
+        <ul>
+          @for (linha of contagem; track linha.resultado.id) {
+            <li>
+              <span>{{ linha.resultado.titulo }}</span>
+              <span class="bolinhas" aria-hidden="true">
+                @for (cheia of linha.bolinhas; track $index) {
+                  <i [class.cheia]="cheia"></i>
+                }
+              </span>
+              <span class="so-leitor">
+                {{ linha.pontos }} {{ linha.pontos === 1 ? 'resposta' : 'respostas' }}
+              </span>
+            </li>
+          }
+        </ul>
+      </section>
+    }
+
+    <app-outros-testes [exceto]="teste.slug" />
+  }
+} @else {
+  <app-erro-carga />
+}

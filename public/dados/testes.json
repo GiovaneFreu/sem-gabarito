@@ -1,0 +1,898 @@
+[
+  {
+    "slug": "que-fila-e-voce",
+    "titulo": "Que fila é você?",
+    "chamada": "Todo mundo tem um jeito de esperar. Descubra se o seu anda rápido.",
+    "capa": "parque",
+    "perguntas": [
+      {
+        "texto": "O despertador tocou. E agora?",
+        "opcoes": [
+          {
+            "texto": "Aperto a soneca três vezes, como combinei comigo.",
+            "resultado": "banco"
+          },
+          {
+            "texto": "Acordei de madrugada, de ansiedade boa.",
+            "resultado": "parque"
+          },
+          {
+            "texto": "Levantei antes dele. O dia rende mais cedo.",
+            "resultado": "pao"
+          },
+          {
+            "texto": "Que horas são? Já era para eu ter saído!",
+            "resultado": "banheiro"
+          }
+        ]
+      },
+      {
+        "texto": "Marcaram um encontro às oito. Você chega...",
+        "opcoes": [
+          {
+            "texto": "Às oito, com alguma coisa para comer.",
+            "resultado": "pao"
+          },
+          {
+            "texto": "Às oito e quarenta, correndo.",
+            "resultado": "banheiro"
+          },
+          {
+            "texto": "Na véspera, se deixarem.",
+            "resultado": "parque"
+          },
+          {
+            "texto": "Às sete e quarenta e cinco, e espero na calçada.",
+            "resultado": "banco"
+          }
+        ]
+      },
+      {
+        "texto": "O que não falta na sua mochila?",
+        "opcoes": [
+          {
+            "texto": "Protetor solar, garrafinha e um mapa.",
+            "resultado": "parque"
+          },
+          {
+            "texto": "Todos os documentos, com cópia.",
+            "resultado": "banco"
+          },
+          {
+            "texto": "Nem sei, peguei a primeira que vi.",
+            "resultado": "banheiro"
+          },
+          {
+            "texto": "Um lanche que dá para dividir.",
+            "resultado": "pao"
+          }
+        ]
+      },
+      {
+        "texto": "Alguém furou a sua frente.",
+        "opcoes": [
+          {
+            "texto": "Fui eu que furei. Era urgente.",
+            "resultado": "banheiro"
+          },
+          {
+            "texto": "Deixo passar. Deve estar com pressa.",
+            "resultado": "pao"
+          },
+          {
+            "texto": "Mostro a minha senha, em silêncio.",
+            "resultado": "banco"
+          },
+          {
+            "texto": "Nem vi, estava contando quantos faltam.",
+            "resultado": "parque"
+          }
+        ]
+      },
+      {
+        "texto": "Como você resolve um problema difícil?",
+        "opcoes": [
+          {
+            "texto": "Faço uma lista e sigo na ordem.",
+            "resultado": "banco"
+          },
+          {
+            "texto": "Converso com quem estiver por perto.",
+            "resultado": "pao"
+          },
+          {
+            "texto": "Imagino como vai ser bom quando acabar.",
+            "resultado": "parque"
+          },
+          {
+            "texto": "Na última hora, mas resolvo.",
+            "resultado": "banheiro"
+          }
+        ]
+      },
+      {
+        "texto": "Qual destes elogios você mais ouve?",
+        "opcoes": [
+          {
+            "texto": "“Sua animação contagia.”",
+            "resultado": "parque"
+          },
+          {
+            "texto": "“Não sei como, mas deu certo.”",
+            "resultado": "banheiro"
+          },
+          {
+            "texto": "“Com você o dia começa bem.”",
+            "resultado": "pao"
+          },
+          {
+            "texto": "“Ainda bem que você anotou.”",
+            "resultado": "banco"
+          }
+        ]
+      }
+    ],
+    "resultados": [
+      {
+        "id": "pao",
+        "titulo": "Fila do pão",
+        "texto": "Você anda rápido, conhece todo mundo pelo nome e melhora a manhã dos outros sem perceber. Quem espera ao seu lado sai com pão quente e uma notícia do bairro.",
+        "combina": "café da tarde, vizinhança e conversa curta",
+        "evite": "deixar para amanhã",
+        "desenho": [
+          ".............",
+          ".............",
+          ".............",
+          "....#####....",
+          "..##.###.##..",
+          ".###.##.####.",
+          "###.###.#####",
+          "###.##.###.##",
+          "#######.##.##",
+          ".######.####.",
+          "..#########..",
+          ".............",
+          "............."
+        ]
+      },
+      {
+        "id": "banco",
+        "titulo": "Fila do banco",
+        "texto": "Você tem método. Sabe o número da senha, o guichê certo e o documento que vão pedir. Pode demorar, mas com você nada volta por falta de assinatura.",
+        "combina": "planilha, pasta com elástico e chegar cedo",
+        "evite": "improviso",
+        "desenho": [
+          "..#########..",
+          "..#.......#..",
+          "..#.#####.#..",
+          "..#.....#.#..",
+          "..#.....#.#..",
+          "..#..####.#..",
+          "..#.....#.#..",
+          "..#.....#.#..",
+          "..#.#####.#..",
+          "..#.......#..",
+          "..#########..",
+          "..#.#.#.#.#..",
+          "............."
+        ]
+      },
+      {
+        "id": "banheiro",
+        "titulo": "Fila do banheiro",
+        "texto": "Com você tudo é agora. Planos longos dão aflição, e prazo apertado dá energia. O caminho é dramático, mas você sempre chega.",
+        "combina": "atalho, corrida e último minuto",
+        "evite": "“é rapidinho”",
+        "desenho": [
+          "......#......",
+          ".....###.....",
+          ".....###.....",
+          "....#####....",
+          "...#######...",
+          "..#########..",
+          "..#########..",
+          ".###########.",
+          ".##.########.",
+          ".##.########.",
+          "..##..#####..",
+          "...#######...",
+          ".....###....."
+        ]
+      },
+      {
+        "id": "parque",
+        "titulo": "Fila da roda-gigante",
+        "texto": "Para você, esperar faz parte da diversão. Você já imaginou o passeio inteiro antes de chegar a sua vez, e quem está junto começa a gostar da fila também.",
+        "combina": "contagem regressiva, foto em grupo e algodão-doce",
+        "evite": "quem conta o final",
+        "desenho": [
+          "....#####....",
+          "..##..#..##..",
+          ".#....#....#.",
+          ".#....#....#.",
+          "#.....#.....#",
+          "#.....#.....#",
+          "#############",
+          "#....###....#",
+          "#....#.#....#",
+          ".#..#...#..#.",
+          ".#..#...#..#.",
+          "..###...###..",
+          "...#######..."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "objeto-da-casa-de-vo",
+    "titulo": "Que objeto da casa de vó é você?",
+    "chamada": "Alguma coisa naquela casa tem a sua cara. Falta descobrir qual.",
+    "capa": "pinguim",
+    "perguntas": [
+      {
+        "texto": "Chegou visita sem avisar.",
+        "opcoes": [
+          {
+            "texto": "Fico no meu canto, observando tudo.",
+            "resultado": "pinguim"
+          },
+          {
+            "texto": "Continuo o que estava fazendo, mas escuto tudo.",
+            "resultado": "costura"
+          },
+          {
+            "texto": "Em dez minutos tem comida para todo mundo.",
+            "resultado": "panela"
+          },
+          {
+            "texto": "Puxo assunto antes de a pessoa sentar.",
+            "resultado": "radio"
+          }
+        ]
+      },
+      {
+        "texto": "Sua gaveta mais bagunçada tem...",
+        "opcoes": [
+          {
+            "texto": "Potes sem tampa e tampas sem pote.",
+            "resultado": "panela"
+          },
+          {
+            "texto": "Pilhas. Algumas funcionam.",
+            "resultado": "radio"
+          },
+          {
+            "texto": "Linha, botão e uma tesoura que ninguém pode usar.",
+            "resultado": "costura"
+          },
+          {
+            "texto": "Lembrancinhas de lugares que nem lembro.",
+            "resultado": "pinguim"
+          }
+        ]
+      },
+      {
+        "texto": "Como você fica com raiva?",
+        "opcoes": [
+          {
+            "texto": "Conserto alguma coisa até passar.",
+            "resultado": "costura"
+          },
+          {
+            "texto": "Mudo de lugar e não explico por quê.",
+            "resultado": "pinguim"
+          },
+          {
+            "texto": "Falo. Bastante.",
+            "resultado": "radio"
+          },
+          {
+            "texto": "Seguro, seguro, seguro e uma hora apito.",
+            "resultado": "panela"
+          }
+        ]
+      },
+      {
+        "texto": "Qual é o seu domingo ideal?",
+        "opcoes": [
+          {
+            "texto": "Futebol, música e notícia, nessa ordem.",
+            "resultado": "radio"
+          },
+          {
+            "texto": "Sem sair do lugar.",
+            "resultado": "pinguim"
+          },
+          {
+            "texto": "Almoço que começa às onze e acaba às cinco.",
+            "resultado": "panela"
+          },
+          {
+            "texto": "Terminar aquele projeto parado desde março.",
+            "resultado": "costura"
+          }
+        ]
+      },
+      {
+        "texto": "O que mais pedem para você?",
+        "opcoes": [
+          {
+            "texto": "A receita.",
+            "resultado": "panela"
+          },
+          {
+            "texto": "Um jeitinho em algo que quebrou.",
+            "resultado": "costura"
+          },
+          {
+            "texto": "Companhia, mesmo em silêncio.",
+            "resultado": "pinguim"
+          },
+          {
+            "texto": "Novidades.",
+            "resultado": "radio"
+          }
+        ]
+      },
+      {
+        "texto": "Escolha um som.",
+        "opcoes": [
+          {
+            "texto": "O chiado entre duas estações.",
+            "resultado": "radio"
+          },
+          {
+            "texto": "Tchi, tchi, tchi.",
+            "resultado": "panela"
+          },
+          {
+            "texto": "O zumbido da geladeira.",
+            "resultado": "pinguim"
+          },
+          {
+            "texto": "Tec-tec-tec-tec.",
+            "resultado": "costura"
+          }
+        ]
+      }
+    ],
+    "resultados": [
+      {
+        "id": "pinguim",
+        "titulo": "Pinguim de geladeira",
+        "texto": "Você não faz nada que peça explicação, e mesmo assim a cozinha ficaria estranha sem você. Vê tudo, comenta pouco e tem mais estilo do que admite.",
+        "combina": "toalha de crochê, silêncio e lugar fixo",
+        "evite": "mudança",
+        "desenho": [
+          "....#####....",
+          "...#######...",
+          "...#.###.#...",
+          "...#######...",
+          "...##...##...",
+          "..##.....##..",
+          ".###.....###.",
+          ".#.#.....#.#.",
+          ".#.#.....#.#.",
+          "...#.....#...",
+          "...##...##...",
+          "....#####....",
+          "..####.####.."
+        ]
+      },
+      {
+        "id": "radio",
+        "titulo": "Rádio de pilha",
+        "texto": "Você é companhia. Tem assunto para o café, para o almoço e para a falta de luz. Às vezes chia, mas todo mundo presta atenção quando você fala.",
+        "combina": "varanda, jogo de domingo e vizinho curioso",
+        "evite": "“depois a gente conversa”",
+        "desenho": [
+          "..........#..",
+          ".........#...",
+          "........#....",
+          "#############",
+          "#...........#",
+          "#.####..###.#",
+          "#.#..#......#",
+          "#.#..#..###.#",
+          "#.####......#",
+          "#.......###.#",
+          "#...........#",
+          "#############",
+          "..#.......#.."
+        ]
+      },
+      {
+        "id": "costura",
+        "titulo": "Máquina de costura",
+        "texto": "Você resolve. Enquanto os outros discutem o rasgo, você já achou a linha da cor certa. Pesa um pouco para mudar de lugar, mas dura a vida inteira.",
+        "combina": "caixa de botões, paciência e luz boa",
+        "evite": "jogar fora e comprar outro",
+        "desenho": [
+          ".............",
+          "..#########..",
+          ".##########.#",
+          ".############",
+          ".##########.#",
+          "..#.....###..",
+          "..#......##..",
+          "..#......##..",
+          "..#......##..",
+          "..#......##..",
+          "#############",
+          "#############",
+          "............."
+        ]
+      },
+      {
+        "id": "panela",
+        "titulo": "Panela de pressão",
+        "texto": "Você faz em meia hora o que os outros levam a tarde toda. Por fora, barulho; por dentro, feijão no ponto. Só precisa de alguém que lembre de soltar a pressão.",
+        "combina": "casa cheia, prazo curto e louro",
+        "evite": "“calma”",
+        "desenho": [
+          "....#...#....",
+          "...#...#.....",
+          "....#...#....",
+          ".............",
+          "......#......",
+          "....#####....",
+          "..#########..",
+          "#############",
+          ".###########.",
+          ".###########.",
+          ".###########.",
+          ".###########.",
+          "..#########.."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "barraca-da-feira",
+    "titulo": "Que barraca da feira é você?",
+    "chamada": "São sete da manhã, a rua está fechada e uma das barracas é a sua.",
+    "capa": "fruta",
+    "perguntas": [
+      {
+        "texto": "Sexta à noite. Você quer...",
+        "opcoes": [
+          {
+            "texto": "Passar “rapidinho” na loja de utilidades.",
+            "resultado": "tudo"
+          },
+          {
+            "texto": "Experimentar um lugar novo.",
+            "resultado": "fruta"
+          },
+          {
+            "texto": "Chá, cobertor e silêncio.",
+            "resultado": "erva"
+          },
+          {
+            "texto": "Barulho, gente e alguma coisa frita.",
+            "resultado": "pastel"
+          }
+        ]
+      },
+      {
+        "texto": "Alguém perto de você está de mau humor.",
+        "opcoes": [
+          {
+            "texto": "Senta um pouco e me conta.",
+            "resultado": "erva"
+          },
+          {
+            "texto": "Já comeu hoje?",
+            "resultado": "pastel"
+          },
+          {
+            "texto": "Prova isto aqui, vai melhorar.",
+            "resultado": "fruta"
+          },
+          {
+            "texto": "Tenho lenço, bala e um guarda-chuva na bolsa.",
+            "resultado": "tudo"
+          }
+        ]
+      },
+      {
+        "texto": "Como você convence alguém?",
+        "opcoes": [
+          {
+            "texto": "“Prova um pedacinho, sem compromisso.”",
+            "resultado": "fruta"
+          },
+          {
+            "texto": "Pelo cheiro.",
+            "resultado": "pastel"
+          },
+          {
+            "texto": "“Leva dois que sai mais barato.”",
+            "resultado": "tudo"
+          },
+          {
+            "texto": "Com calma e uma boa história.",
+            "resultado": "erva"
+          }
+        ]
+      },
+      {
+        "texto": "Sua mesa de trabalho é...",
+        "opcoes": [
+          {
+            "texto": "Um pequeno depósito.",
+            "resultado": "tudo"
+          },
+          {
+            "texto": "Cheia de plantas.",
+            "resultado": "erva"
+          },
+          {
+            "texto": "Um caos que funciona.",
+            "resultado": "pastel"
+          },
+          {
+            "texto": "Colorida.",
+            "resultado": "fruta"
+          }
+        ]
+      },
+      {
+        "texto": "Um dia perfeito termina...",
+        "opcoes": [
+          {
+            "texto": "Com sobremesa.",
+            "resultado": "fruta"
+          },
+          {
+            "texto": "Com tudo guardado no lugar.",
+            "resultado": "tudo"
+          },
+          {
+            "texto": "Com a roupa cheirando a festa.",
+            "resultado": "pastel"
+          },
+          {
+            "texto": "Cedo.",
+            "resultado": "erva"
+          }
+        ]
+      },
+      {
+        "texto": "Qual frase poderia ser sua?",
+        "opcoes": [
+          {
+            "texto": "“Cabe mais um!”",
+            "resultado": "pastel"
+          },
+          {
+            "texto": "“Isso passa.”",
+            "resultado": "erva"
+          },
+          {
+            "texto": "“Eu sabia que um dia ia precisar.”",
+            "resultado": "tudo"
+          },
+          {
+            "texto": "“Hoje está docinho.”",
+            "resultado": "fruta"
+          }
+        ]
+      }
+    ],
+    "resultados": [
+      {
+        "id": "pastel",
+        "titulo": "Barraca de pastel",
+        "texto": "Você é o motivo de muita gente sair de casa. Faz barulho, junta desconhecidos na mesma mesa e não deixa ninguém ir embora com fome.",
+        "combina": "caldo de cana, guardanapo e fila animada",
+        "evite": "roupa clara",
+        "desenho": [
+          ".............",
+          "#.#.#.#.#.#.#",
+          "#############",
+          ".###########.",
+          "####.###.####",
+          ".###########.",
+          "######.######",
+          ".###########.",
+          "####.###.####",
+          ".###########.",
+          "#############",
+          "#.#.#.#.#.#.#",
+          "............."
+        ]
+      },
+      {
+        "id": "fruta",
+        "titulo": "Barraca de fruta",
+        "texto": "Você conquista na primeira mordida. É generosidade com estratégia: oferece um pedacinho, e a pessoa volta toda semana.",
+        "combina": "sacola retornável, faca afiada e manhã de sol",
+        "evite": "apertar sem levar",
+        "desenho": [
+          "..#...#...#..",
+          "...#..#..#...",
+          ".#..#####..#.",
+          "..#########..",
+          "....#####....",
+          "...#.#.#.#...",
+          "..#.#.#.#.#..",
+          "..##.#.#.##..",
+          "..#.#.#.#.#..",
+          "..##.#.#.##..",
+          "..#.#.#.#.#..",
+          "...#.#.#.#...",
+          "....#####...."
+        ]
+      },
+      {
+        "id": "erva",
+        "titulo": "Barraca de ervas",
+        "texto": "Você tem resposta para quase tudo e nenhuma pressa para dar. As pessoas chegam com um problema e saem com um chá, um conselho e a sensação de que vai dar certo.",
+        "combina": "bule, quintal e fim de tarde",
+        "evite": "notificação",
+        "desenho": [
+          "..##.....##..",
+          ".####...####.",
+          ".#####.#####.",
+          "..####.####..",
+          "....##.##....",
+          "......#......",
+          "......#......",
+          "......#......",
+          "..#########..",
+          "..#########..",
+          "...#######...",
+          "...#######...",
+          "....#####...."
+        ]
+      },
+      {
+        "id": "tudo",
+        "titulo": "Barraca que vende de tudo",
+        "texto": "Pano de prato, pilha, ralador, guarda-chuva: com você sempre tem. Ninguém entende a organização, mas todo mundo sabe a quem recorrer.",
+        "combina": "bolso, etiqueta e “vai que precisa”",
+        "evite": "mala pequena",
+        "desenho": [
+          "......#......",
+          "....#####....",
+          "..#########..",
+          ".###########.",
+          "#############",
+          "#.##..#..##.#",
+          "......#......",
+          "......#......",
+          "......#......",
+          "......#......",
+          "...#..#......",
+          "...#..#......",
+          "....##......."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "onibus-de-viagem",
+    "titulo": "Quem é você no ônibus de viagem?",
+    "chamada": "Doze horas de estrada mostram quem a pessoa é de verdade.",
+    "capa": "janela",
+    "perguntas": [
+      {
+        "texto": "Qual poltrona você escolhe?",
+        "opcoes": [
+          {
+            "texto": "Janela. Nem precisa perguntar.",
+            "resultado": "janela"
+          },
+          {
+            "texto": "A mais longe do banheiro, para dormir em paz.",
+            "resultado": "sono"
+          },
+          {
+            "texto": "A que tem espaço para a sacola térmica.",
+            "resultado": "lanche"
+          },
+          {
+            "texto": "Corredor, para conversar com os dois lados.",
+            "resultado": "conversa"
+          }
+        ]
+      },
+      {
+        "texto": "O que vai na mão, e não no bagageiro?",
+        "opcoes": [
+          {
+            "texto": "Um pote que todo mundo vai querer abrir.",
+            "resultado": "lanche"
+          },
+          {
+            "texto": "Travesseiro de pescoço.",
+            "resultado": "sono"
+          },
+          {
+            "texto": "Um baralho.",
+            "resultado": "conversa"
+          },
+          {
+            "texto": "Fone de ouvido e uma lista de músicas tristes.",
+            "resultado": "janela"
+          }
+        ]
+      },
+      {
+        "texto": "O ônibus parou por vinte minutos.",
+        "opcoes": [
+          {
+            "texto": "Volto sabendo a vida do motorista.",
+            "resultado": "conversa"
+          },
+          {
+            "texto": "Desço para ver o céu.",
+            "resultado": "janela"
+          },
+          {
+            "texto": "Parou?",
+            "resultado": "sono"
+          },
+          {
+            "texto": "Já sei qual salgado é o bom daqui.",
+            "resultado": "lanche"
+          }
+        ]
+      },
+      {
+        "texto": "Um bebê começou a chorar.",
+        "opcoes": [
+          {
+            "texto": "Ofereço um biscoito para a família.",
+            "resultado": "lanche"
+          },
+          {
+            "texto": "Faço careta até ele rir.",
+            "resultado": "conversa"
+          },
+          {
+            "texto": "Não ouvi.",
+            "resultado": "sono"
+          },
+          {
+            "texto": "Aumento a música.",
+            "resultado": "janela"
+          }
+        ]
+      },
+      {
+        "texto": "Faltam três horas para chegar.",
+        "opcoes": [
+          {
+            "texto": "Dá para mais um cochilo.",
+            "resultado": "sono"
+          },
+          {
+            "texto": "Que pena, eu estava gostando.",
+            "resultado": "janela"
+          },
+          {
+            "texto": "Já combinamos de nos ver lá.",
+            "resultado": "conversa"
+          },
+          {
+            "texto": "Hora de abrir o segundo pacote.",
+            "resultado": "lanche"
+          }
+        ]
+      },
+      {
+        "texto": "O que você conta da viagem?",
+        "opcoes": [
+          {
+            "texto": "“Fiz três amigos.”",
+            "resultado": "conversa"
+          },
+          {
+            "texto": "“Comi muito bem.”",
+            "resultado": "lanche"
+          },
+          {
+            "texto": "“Passamos por um vale lindo.”",
+            "resultado": "janela"
+          },
+          {
+            "texto": "“Foi rápida.”",
+            "resultado": "sono"
+          }
+        ]
+      }
+    ],
+    "resultados": [
+      {
+        "id": "sono",
+        "titulo": "Quem dorme antes de sair da rodoviária",
+        "texto": "Você fecha os olhos na plataforma e abre no destino. Nada te abala: curva, buraco, filme dublado. É um talento, e todo mundo tem um pouco de inveja.",
+        "combina": "manta, viagem noturna e poltrona que reclina",
+        "evite": "“vamos ver um filme?”",
+        "desenho": [
+          "....###......",
+          "..###...####.",
+          ".###......#..",
+          ".###.....#...",
+          "###.....####.",
+          "###..........",
+          "###..........",
+          "###..........",
+          ".###.......#.",
+          ".####.....##.",
+          "..#########..",
+          "...#######...",
+          ".....###....."
+        ]
+      },
+      {
+        "id": "lanche",
+        "titulo": "Quem leva o lanche",
+        "texto": "Sanduíche no papel-alumínio, fruta cortada, café na garrafa térmica. Você planeja a viagem pelas refeições, e a poltrona ao lado é a mais disputada do ônibus.",
+        "combina": "sacola térmica, guardanapo e parada boa",
+        "evite": "“lá a gente come”",
+        "desenho": [
+          "......#......",
+          ".....###.....",
+          ".....###.....",
+          "....#####....",
+          "....#####....",
+          "...##.####...",
+          "..#######.#..",
+          ".####.######.",
+          ".###########.",
+          "####.####.###",
+          "############.",
+          ".###.#######.",
+          "...#######..."
+        ]
+      },
+      {
+        "id": "janela",
+        "titulo": "Quem vai olhando pela janela",
+        "texto": "Para você, a estrada é a melhor parte. Cada cidadezinha ganha uma história, e a viagem inteira parece o clipe de uma música que só você está ouvindo.",
+        "combina": "fone de ouvido, chuva fina e fim de tarde",
+        "evite": "cortina fechada",
+        "desenho": [
+          ".............",
+          "#############",
+          "#...........#",
+          "#.......##..#",
+          "#.......##..#",
+          "#...........#",
+          "#...#.......#",
+          "#..###...#..#",
+          "#.#####.###.#",
+          "#############",
+          ".............",
+          "#############",
+          "............."
+        ]
+      },
+      {
+        "id": "conversa",
+        "titulo": "Quem faz amizade com a fileira toda",
+        "texto": "Você embarca sem conhecer ninguém e desce com três convites para almoço. Sabe o nome do motorista, o destino de cada um e o desfecho de pelo menos uma novela de família.",
+        "combina": "baralho, corredor e história comprida",
+        "evite": "“boa noite” às oito",
+        "desenho": [
+          "..#########..",
+          ".###########.",
+          "#############",
+          "#############",
+          "##.###.###.##",
+          "#############",
+          "#############",
+          ".###########.",
+          "..#########..",
+          "...###.......",
+          "...##........",
+          "...#.........",
+          "............."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+.pagina {
+  padding-top: 2rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.75rem);
+}
+
+.chamada {
+  margin: 0.75rem 0 0;
+  font-size: 1.25rem;
+}
+
+.colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.5rem clamp(2rem, 6vw, 5rem);
+  align-items: start;
+  margin-top: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font: 700 clamp(1.375rem, 2.6vw, 1.875rem) / 1.2 var(--fonte);
+  text-wrap: balance;
+}
+
+/* No computador, o cartão ao lado já mostra em que pergunta a pessoa está */
+.progresso {
+  display: none;
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+  color: var(--rosa-forte);
+}
+
+/* O foco vai para a pergunta só para o leitor de tela anunciar a troca */
+h2:focus {
+  outline: none;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  min-height: 6rem;
+  padding-top: 1.5rem;
+}
+
+.acoes p {
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .pagina {
+    padding-top: 1.25rem;
+  }
+
+  .colunas {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.75rem;
+  }
+
+  .progresso {
+    display: block;
+  }
+
+  .acoes {
+    min-height: 0;
+  }
+
+  app-cartao {
+    justify-self: start;
+  }
+}
