@@ -1,5 +1,7 @@
 # Sem Gabarito
 
+**[Abrir o site](https://giovanefreu.github.io/sem-gabarito/)**
+
 Site de testes de personalidade de brincadeira, feito em Angular. Tudo parece um cartão-resposta de prova, só que nenhuma resposta está errada.
 
 Projeto feito para o desafio "Criando um Clone do BuzzFeed com Angular", do bootcamp Deal Spring Boot e Angular, da [DIO](https://www.dio.me/). Em vez de copiar o site original, criei nome, visual, perguntas e resultados próprios.
@@ -50,6 +52,10 @@ src/app/
 ├── guards/        confere se o teste e o resultado existem antes de abrir a rota
 └── modelos/       tipos do teste e cálculo do resultado
 ```
+
+## Publicação
+
+A cada envio para a `main`, o GitHub Actions roda os testes, gera a versão de produção e publica no GitHub Pages. O passo a passo está em `.github/workflows/pages.yml`.
 
 ## Tecnologias
 
